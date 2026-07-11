@@ -489,7 +489,7 @@ function BoardVias() {
       seed = (seed * 9301 + 49297) % 233280;
       return seed / 233280;
     };
-    for(let i=0; i<150; i++) {
+    for(let i=0; i<50; i++) {
       v.push([
         (random() - 0.5) * 3.0,
         (random() - 0.5) * 2.0
@@ -653,7 +653,7 @@ export default function PCBScene({ scale = 1.2 }: { scale?: number }) {
       seed = (seed * 9301 + 49297) % 233280;
       return seed / 233280;
     };
-    for(let i=0; i<30; i++) {
+    for(let i=0; i<12; i++) {
       const px = (random() - 0.5) * 2.8;
       const pz = (random() - 0.5) * 1.8;
       if (Math.abs(px) < 0.6 && Math.abs(pz) < 0.6) continue;

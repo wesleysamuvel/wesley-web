@@ -51,7 +51,7 @@ function InstancedGroup({
   }, [matrices]);
   
   if (matrices.length === 0) return null;
-  return <instancedMesh ref={meshRef} args={[geometry, material, matrices.length]} />;
+  return <instancedMesh ref={meshRef} args={[geometry, material, matrices.length]} frustumCulled={false} />;
 }
 
 const matBase = new THREE.MeshPhysicalMaterial({ color: '#101015', metalness: 1.0, roughness: 0.1, transparent: true, opacity: 0.3, iridescence: 0.8, iridescenceIOR: 1.5 });
@@ -242,7 +242,7 @@ export default function WaferScene({ scale = 0.7 }: { scale?: number }) {
         <InstancedGroup geometry={planeGeo} material={matIo} matrices={mIo} />
 
         {/* Batched Scribe Lines */}
-        <lineSegments geometry={scribeGeo}>
+        <lineSegments geometry={scribeGeo} frustumCulled={false}>
           <lineBasicMaterial color="#909098" transparent opacity={0.3} />
         </lineSegments>
 

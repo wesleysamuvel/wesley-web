@@ -4,9 +4,9 @@ import { useRef, useState, useEffect, useCallback } from 'react';
 import { motion, useInView, AnimatePresence } from 'framer-motion';
 
 const contactLinks = [
-  { label: 'Email', value: 'wesley@example.com', href: 'mailto:wesley@example.com', icon: '→', color: '#00e5ff' },
-  { label: 'GitHub', value: 'github.com/wesley', href: '#', icon: '→', color: '#00d4aa' },
-  { label: 'LinkedIn', value: 'linkedin.com/in/wesley', href: '#', icon: '→', color: '#3b82f6' },
+  { label: 'Email', value: 'wesleysamuvel12@gmail.com', href: 'mailto:wesleysamuvel12@gmail.com', icon: '→', color: '#00e5ff' },
+  { label: 'GitHub', value: 'github.com/wesleysamuvel', href: 'https://github.com/wesleysamuvel', icon: '→', color: '#00d4aa' },
+  { label: 'LinkedIn', value: 'linkedin.com/in/wesleysamuvel', href: 'https://linkedin.com/in/wesleysamuvel', icon: '→', color: '#3b82f6' },
   { label: 'Resume', value: 'Download CV (PDF)', href: '#', icon: '→', color: '#a855f7' },
 ];
 
@@ -133,6 +133,8 @@ export default function ContactSection() {
                       <motion.a
                         key={link.label}
                         href={link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
                         initial={{ opacity: 0, y: 15 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: i * 0.1 }}
