@@ -186,7 +186,7 @@ export default function WaferScene({ scale = 0.7 }: { scale?: number }) {
     <>
       <OrbitControls enableZoom={false} enablePan={false} autoRotate autoRotateSpeed={0.5} minPolarAngle={0.2} maxPolarAngle={Math.PI / 2.0} dampingFactor={0.08} enableDamping />
       <group ref={groupRef} scale={scale} rotation={[-Math.PI / 3.5, 0, 0]}>
-        <Environment preset="city" environmentIntensity={0.8} />
+        <Environment files="https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/potsdamer_platz_1k.hdr" environmentIntensity={0.8} />
         <ambientLight intensity={0.2} />
         <directionalLight position={[5, 8, 5]} intensity={1.5} color="#e0e8ff" />
         <pointLight position={[0, 5, 0]} intensity={1} color="#c0c0ff" distance={12} />

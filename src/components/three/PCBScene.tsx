@@ -681,7 +681,7 @@ export default function PCBScene({ scale = 1.2 }: { scale?: number }) {
       <OrbitControls enableZoom={true} enablePan={true} autoRotate={false} minPolarAngle={0} maxPolarAngle={Math.PI / 1.8} dampingFactor={0.05} enableDamping />
       
       {/* Darker CAD Environment & Lighting (No Harsh White Light) */}
-      <Environment preset="city" environmentIntensity={0.6} />
+      <Environment files="https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/potsdamer_platz_1k.hdr" environmentIntensity={0.6} />
       <ambientLight intensity={0.3} />
       <directionalLight position={[10, 15, 10]} intensity={0.5} color="#e8f0ff" castShadow />
 
